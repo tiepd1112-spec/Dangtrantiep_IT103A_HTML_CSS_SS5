@@ -1,0 +1,21 @@
+.dichvu {
+    background-color: #f4f4f9;
+    padding: 30px;
+}
+
+.dichvu h1 {
+    color: #1e90ff;
+    text-align: center;
+}
+
+.mota {
+    text-align: center;
+}
+
+.gach {
+    text-decoration: underline line-through;
+}
+
+.dam {
+    font-weight: bold;
+}

@@ -1,0 +1,26 @@
+h2 {
+    color: #1e90ff;
+    text-align: center;
+}
+
+h3 {
+    color: #1e90ff;
+}
+
+.doctor {
+    text-align: center;
+    padding: 20px;
+}
+
+.doctor img {
+    width: 200px;
+    padding: 10px;
+}
+
+.doctor img:hover {
+    background-color: #e6f7ff;
+}
+
+.center {
+    text-align: center;
+}

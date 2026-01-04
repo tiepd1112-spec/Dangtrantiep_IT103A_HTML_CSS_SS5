@@ -1,0 +1,45 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #0066cc;
+    font-weight: bold;
+}
+
+.intro {
+    color: #1e90ff;
+    font-style: italic;
+    font-weight: bold;
+}
+
+img {
+    width: 450px;
+    margin: 20px 0;
+}
+
+h2 {
+    color: #1e90ff;
+    font-weight: bold;
+    margin-top: 40px;
+}
+
+p {
+    color: #000;
+    font-weight: 500;
+}
+
+.red {
+    color: red;
+    font-weight: bold;
+}
+
+.underline {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.bold {
+    font-weight: bold;
+}

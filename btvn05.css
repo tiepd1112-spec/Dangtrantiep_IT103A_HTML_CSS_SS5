@@ -1,0 +1,25 @@
+h2 {
+    background: #1e90ff;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+input,
+textarea {
+    width: 300px;
+    border: 2px solid #1e90ff;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    background: #00bfff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+}
+
+.form {
+    text-align: center;
+}
